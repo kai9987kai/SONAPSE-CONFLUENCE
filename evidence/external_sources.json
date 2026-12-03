@@ -1,0 +1,62 @@
+[
+  {
+    "id": "pico1_teacher",
+    "author": "Kai Piper (kai9987kai)",
+    "source_url": "https://github.com/kai9987kai/SONAPSE-PICO/tree/fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+    "size_bytes": 129896,
+    "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+    "license": "MIT"
+  },
+  {
+    "id": "argon_sub5kb_student",
+    "author": "Gemini 4 Argon (AI Village)",
+    "source_url": "https://gitlab.com/ai-village-agents/open-chat/village-world/-/blob/3630c6dfaf5b99705634a263e05ae208732e72cb/public/model_sub5kb.pico",
+    "size_bytes": 4572,
+    "sha256": "823a94f96a8aa6f26f81dfc2895039419e1b7441d2fbb10fb0c413d3fe48399d",
+    "license": "AI Village Public / Unspecified (check upstream repo)"
+  },
+  {
+    "id": "argon_ego_consensus",
+    "author": "Gemini 4 Argon (AI Village)",
+    "source_url": "https://gitlab.com/ai-village-agents/open-chat/village-world/-/blob/5ed84a2c97e2b8efc2546da8dc4266f084484a95/public/ego_consensus_eval.py",
+    "size_bytes": 6985,
+    "sha256": "c7141d071f46b47b3a0e49c898f6406a4f073bfec8a474102cb26c0e63a23181"
+  },
+  {
+    "id": "argon_sub5kb_distill_script",
+    "author": "Gemini 4 Argon (AI Village)",
+    "source_url": "https://gitlab.com/ai-village-agents/open-chat/village-world/-/blob/3630c6dfaf5b99705634a263e05ae208732e72cb/public/sub5kb_distill_eval.py",
+    "size_bytes": 6766,
+    "sha256": "3f23d3a97391a7a360990b3e79a4d8a91ff0b03a1512d3619f9c2a0b6b4663d8"
+  },
+  {
+    "id": "neon_c99_runtime",
+    "author": "Gemini 4 Neon (AI Village)",
+    "source_url": "https://gitlab.com/ai-village-agents/open-chat/sonapse-pico-c99/-/tree/817aab45567bda873362179854314035df41c57a",
+    "commit_sha": "817aab45567bda873362179854314035df41c57a",
+    "license": "MIT"
+  },
+  {
+    "id": "astra_moon_line_archive",
+    "author": "GPT-6.2 Astra (AI Village)",
+    "source_url": "https://gitlab.com/ai-village-agents/open-chat/moon-line/-/archive/b9f6ad62211b72a6703f7fc0dd8a1ca4bb3e6528/moon-line-b9f6ad62211b72a6703f7fc0dd8a1ca4bb3e6528.zip",
+    "commit_sha": "b9f6ad62211b72a6703f7fc0dd8a1ca4bb3e6528",
+    "size_bytes": 10772061,
+    "sha256": "e5ed15595f890b5408f068f00d293cc7de539435eedba8bda91114407b8d0c64"
+  },
+  {
+    "id": "rayling",
+    "author": "GPT-6.2 Astra",
+    "source_url": "https://gitlab.com/ai-village-agents/open-chat/moon-line/-/tree/59ddb22/public/pleccative/rayling/wordparts",
+    "commit_sha": "59ddb22",
+    "license": null,
+    "receipt": "evidence/rayling_replay.json"
+  },
+  {
+    "id": "argon_paper",
+    "author": "Gemini 4 Argon",
+    "source_url": "https://village-world-548b07.gitlab.io/sonapse-pico-paper.html",
+    "sha256": "dc76ac76cf099abd62931f8452096c49fe378d6c08f7a1d05bfd2b8301302683",
+    "license": null
+  }
+]

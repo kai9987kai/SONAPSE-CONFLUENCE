@@ -1,0 +1,23 @@
+{
+  "domain": "environment",
+  "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+  "model_sha256": "e685311a0141bb375960c570abdeb4a74ddd96aaa77154cf76b4745f5feea5aa",
+  "shapes": [
+    32,
+    12,
+    2
+  ],
+  "max_logit_error": 1.1905194092776128e-06,
+  "weight_bytes": 5512,
+  "state_bytes": 128,
+  "scratch_next_state_bytes": 128,
+  "executable_bytes": 148274,
+  "seconds_per_step": [
+    1.38e-06,
+    1.39e-06,
+    1.37e-06,
+    1.4e-06,
+    1.39e-06
+  ],
+  "iterations_per_trial": 100000
+}

@@ -1,0 +1,338 @@
+{
+  "schema": 1,
+  "hardware": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+  "platform": "Windows-11-10.0.28120-SP0",
+  "numpy": "2.4.3",
+  "source_sha256": "9df5a70696562cd21c3c32c285f0d8023ed62148a825929030158fb061ab0d6b",
+  "timing": "batch-one sequence including Python wrapper and output allocation; one warmup",
+  "comparisons": [
+    {
+      "domain": "environment",
+      "mode": "zero",
+      "package_sha256": "774bfb1eed700dc9d38b630f9c76099721b95d643106916c0ed725c80bfe8467",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 0.0,
+      "retained_package_bytes": 398,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 198.6,
+        "p90_sequence_us": 283.2,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 165.9,
+        "p90_sequence_us": 243.6,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "int4",
+      "package_sha256": "f9e5bf83c4800631c9044f18e18959a32afb3e687124419598714c7c14e9a39f",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.430511474609375e-06,
+      "retained_package_bytes": 1107,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 324.5,
+        "p90_sequence_us": 421.1,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 163.0,
+        "p90_sequence_us": 169.4,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "row4",
+      "package_sha256": "43004b40c1f3edff98c3318be36bc96d2b83da86042e6198a7671d396c4585e7",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.9073486328125e-06,
+      "retained_package_bytes": 1383,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 175.2,
+        "p90_sequence_us": 365.6,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 87.5,
+        "p90_sequence_us": 163.8,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "group4",
+      "package_sha256": "ba6376c9d1738699a263e7124728a19b229c6ce8436283957f1943150052fb4f",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.9073486328125e-06,
+      "retained_package_bytes": 1273,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 293.8,
+        "p90_sequence_us": 299.8,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 148.0,
+        "p90_sequence_us": 170.8,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "int8",
+      "package_sha256": "6132c671b2b25b29e65180c7fc609bac04e99be976c0a7fd66a4da885d058e91",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.430511474609375e-06,
+      "retained_package_bytes": 1796,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 308.6,
+        "p90_sequence_us": 323.1,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 162.3,
+        "p90_sequence_us": 182.6,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "fp16",
+      "package_sha256": "73330379945ebf0a782ce14385207a719ce603bc5e9ec874aa0ff032b0a860bb",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.430511474609375e-06,
+      "retained_package_bytes": 3154,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 1206.0,
+        "p90_sequence_us": 1368.2,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 86.0,
+        "p90_sequence_us": 168.0,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "fp32",
+      "package_sha256": "18a689973554a22e38c9e3bf776c25235365951511e95f3b97dc728e031b819d",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.430511474609375e-06,
+      "retained_package_bytes": 5910,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 243.9,
+        "p90_sequence_us": 354.0,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 163.0,
+        "p90_sequence_us": 168.5,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "environment",
+      "mode": "selected",
+      "package_sha256": "281a017dc4de5450ea34c5fa95d6b2727802d6bdb421213230f14ac72d2d0779",
+      "checked_sequences": 12,
+      "sequence_length": 12,
+      "max_abs_logit_error": 1.430511474609375e-06,
+      "retained_package_bytes": 1110,
+      "decoded_tensor_bytes": 5512,
+      "packed_c99": {
+        "median_sequence_us": 316.5,
+        "p90_sequence_us": 356.4,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 164.5,
+        "p90_sequence_us": 221.7,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "zero",
+      "package_sha256": "ef99728a9e25de03142759e640e4d9b72152bc5b26ca69aa07b02398071c3acc",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 0.0,
+      "retained_package_bytes": 936,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 464.6,
+        "p90_sequence_us": 603.4,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 253.8,
+        "p90_sequence_us": 264.9,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "int4",
+      "package_sha256": "501e1aad3440c45fa9c6395efbcba780c5de18c1cafb3deb0b4cacffac407f6f",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 3.337860107421875e-06,
+      "retained_package_bytes": 2394,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 732.5,
+        "p90_sequence_us": 895.7,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 253.4,
+        "p90_sequence_us": 260.4,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "row4",
+      "package_sha256": "879b3bb3225e300a05141d0319f4e6dd4977f60b6b7aade3fa67835537003c57",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 3.814697265625e-06,
+      "retained_package_bytes": 2750,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 710.0,
+        "p90_sequence_us": 791.4,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 254.4,
+        "p90_sequence_us": 261.4,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "group4",
+      "package_sha256": "e55c5e23895e96b1af63de55e6d48bfa118ddbcf2d497532c3480f804732744e",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 2.86102294921875e-06,
+      "retained_package_bytes": 2744,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 673.4,
+        "p90_sequence_us": 857.9,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 253.0,
+        "p90_sequence_us": 284.3,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "int8",
+      "package_sha256": "656a0ee220753b81ae23f79fa752b51120f87230acccd8136840e8443c505ad6",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 2.86102294921875e-06,
+      "retained_package_bytes": 3832,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 687.0,
+        "p90_sequence_us": 785.3,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 253.0,
+        "p90_sequence_us": 258.1,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "fp16",
+      "package_sha256": "b0dfe143a56c6733595b0b10e0cc75c52a08053f30f62650f2a45f5fab0928f1",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 2.86102294921875e-06,
+      "retained_package_bytes": 6688,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 3551.1,
+        "p90_sequence_us": 3775.3,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 253.3,
+        "p90_sequence_us": 266.9,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "fp32",
+      "package_sha256": "db48f4fac6926a7fda714c318dbc039a7a30970a3678b0c6dd85815bdcae188a",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 2.86102294921875e-06,
+      "retained_package_bytes": 12440,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 272.1,
+        "p90_sequence_us": 553.6,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 257.0,
+        "p90_sequence_us": 364.9,
+        "samples": 41
+      }
+    },
+    {
+      "domain": "language",
+      "mode": "selected",
+      "package_sha256": "dd8d177cb23c1899205c11f6ba538a55342fb1f9deb5309a280a99de3f89f5dc",
+      "checked_sequences": 12,
+      "sequence_length": 18,
+      "max_abs_logit_error": 2.86102294921875e-06,
+      "retained_package_bytes": 3468,
+      "decoded_tensor_bytes": 11504,
+      "packed_c99": {
+        "median_sequence_us": 723.8,
+        "p90_sequence_us": 896.0,
+        "samples": 41
+      },
+      "decoded_numpy": {
+        "median_sequence_us": 197.7,
+        "p90_sequence_us": 281.5,
+        "samples": 41
+      }
+    }
+  ],
+  "compiler": "gcc.exe (Rev8, Built by MSYS2 project) 15.2.0",
+  "flags": [
+    "-std=c99",
+    "-O2",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-shared"
+  ]
+}

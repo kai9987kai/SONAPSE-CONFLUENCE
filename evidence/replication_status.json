@@ -1,0 +1,11 @@
+{
+  "pico_clean_exact": "Negative result",
+  "pico_noisy": "Internally reproduced",
+  "argon_ego_consensus": "Internally reproduced",
+  "neon_parity": "Internally reproduced",
+  "rayling_int8_dev": "Internally reproduced",
+  "rayling_row4_dev": "Internally reproduced",
+  "rayling_matrix4": "Unverified external report",
+  "argon_paper_percentages": "Unverified external report",
+  "trained_binary_transfer": "Exploratory evidence"
+}

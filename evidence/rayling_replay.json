@@ -1,0 +1,26 @@
+{
+  "results": {
+    "int8": {
+      "dialogues": 160,
+      "targets": 22105,
+      "bits_per_target": 4.978985243018608,
+      "hashes": {
+        "model.json": "fc55109f072196d41d673d30f9bddde85d3e0d0157aa4bf0f86a446de193333f",
+        "weights.bin": "b334db7e2411aa62bf775641afe1879a4e3c0f5d24ecdba1aeb341f07ea5f352"
+      },
+      "package_bytes": 253916
+    },
+    "row_int4": {
+      "dialogues": 160,
+      "targets": 22105,
+      "bits_per_target": 5.168928137730417,
+      "hashes": {
+        "model.json": "dc03b3f56cab3cd46b9709b3214243dd8e5fe48c52e4af5b479b58e33df9b03a",
+        "weights.bin": "f4143cb7f2110ccbb94e5a4afba91f4ffc1ce4e43d506d8a3a9845dadfb76adf"
+      },
+      "package_bytes": 147781
+    }
+  },
+  "dev_sha256": "8c8d11dd6265b8ab76a2daa80ec38f1e6486f2c8bdd7f90807ea57545ea573ee",
+  "torch": "2.11.0+cpu"
+}

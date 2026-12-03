@@ -1,0 +1,94 @@
+{
+  "compiler": "gcc.EXE (Rev8, Built by MSYS2 project) 15.2.0",
+  "host": "Windows-11-10.0.28120-SP0",
+  "timings": "wall time includes process startup, load and I/O",
+  "models": {
+    "model.pico": {
+      "sha256": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5",
+      "modes": {
+        "packed": {
+          "steps": 288,
+          "action_matches": 288,
+          "max_abs_logit_error": 1.1444091796875e-05,
+          "weight_bytes": 132256,
+          "state_bytes": 7184,
+          "seconds_per_96_steps": [
+            0.13264660000277217,
+            0.0716237999877194,
+            0.0727346000057878
+          ]
+        },
+        "fp32": {
+          "steps": 288,
+          "action_matches": 288,
+          "max_abs_logit_error": 1.1444091796875e-05,
+          "weight_bytes": 965648,
+          "state_bytes": 7184,
+          "seconds_per_96_steps": [
+            0.09031060000415891,
+            0.06407629999739584,
+            0.0601743000006536
+          ]
+        }
+      }
+    },
+    "connectome_mixed.pico": {
+      "sha256": "6a422679f9ff9dba12ed80eb5308228eb7c56d9f898149c0ebb377e104fe4511",
+      "modes": {
+        "packed": {
+          "steps": 288,
+          "action_matches": 288,
+          "max_abs_logit_error": 4.76837158203125e-07,
+          "weight_bytes": 1661,
+          "state_bytes": 576,
+          "seconds_per_96_steps": [
+            0.0787201999919489,
+            0.03627300000516698,
+            0.1050727999972878
+          ]
+        },
+        "fp32": {
+          "steps": 288,
+          "action_matches": 288,
+          "max_abs_logit_error": 4.76837158203125e-07,
+          "weight_bytes": 5616,
+          "state_bytes": 576,
+          "seconds_per_96_steps": [
+            0.0543928999977652,
+            0.03690330000245012,
+            0.03187209999305196
+          ]
+        }
+      }
+    },
+    "gru_half_biases.pico": {
+      "sha256": "779e734a22711baccd1b22805c4ae6f97969d032ebd6efa03ca49d85521573ba",
+      "modes": {
+        "packed": {
+          "steps": 288,
+          "action_matches": 288,
+          "max_abs_logit_error": 1.1444091796875e-05,
+          "weight_bytes": 132256,
+          "state_bytes": 7184,
+          "seconds_per_96_steps": [
+            0.07607770001050085,
+            0.06946339999558404,
+            0.07219459999760147
+          ]
+        },
+        "fp32": {
+          "steps": 288,
+          "action_matches": 288,
+          "max_abs_logit_error": 1.33514404296875e-05,
+          "weight_bytes": 965648,
+          "state_bytes": 7184,
+          "seconds_per_96_steps": [
+            0.06643809999513905,
+            0.06240260000049602,
+            0.062116500004776753
+          ]
+        }
+      }
+    }
+  }
+}

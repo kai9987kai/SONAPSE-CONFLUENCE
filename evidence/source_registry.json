@@ -1,0 +1,189 @@
+[
+  {
+    "name": "SONAPSE-central",
+    "url": "https://github.com/kai9987kai/SONAPSE-central",
+    "commit": "23c39c025d2b4d9c4cb5dc03069bbc0eae512510",
+    "files": {
+      "README.md": "23d34516b19e92644b7583f9b912b0b403533e50df147dbb966100b71d1812bf",
+      "RESEARCH_INDEX.md": "dbf7043df29a9b711c7ad06e5fea6ecb5458f53688e7b4cf74350f84a71865e6"
+    },
+    "license": null,
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [],
+    "hf_references": []
+  },
+  {
+    "name": "SONAPSE-CONNECTOME",
+    "url": "https://github.com/kai9987kai/SONAPSE-CONNECTOME",
+    "commit": "a2be712a4fe0dac8e360069edc7740b4e9e37595",
+    "files": {
+      "README.md": "c5217fed46b9c4bc9cfc64f9ced6b0ff9d0c6169411926765c826cd1026f0b7a",
+      "LICENSE": "144c255f0c1d77dbb7640006f6136f7fe7bf47801668e1713ba87c75b1d7ac2a"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [
+      "datasets/synthetic/structural_weights_seed42.npz"
+    ],
+    "hf_references": []
+  },
+  {
+    "name": "SONAPSE-NEXUS-Dashboard",
+    "url": "https://github.com/kai9987kai/SONAPSE-NEXUS-Dashboard",
+    "commit": "d446196b8b936f30552a9e599f07d7a71a00d315",
+    "files": {
+      "README.md": "5eedd93106944872cd0dc2d5212ed7d8b25747e6fcfce5a6e41903c2975ad471",
+      "LICENSE": "a66952eeb3f8f41a1b7b0d99bfd6f74fa16e542c942e97a982b817bf11e4b1bb"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [],
+    "hf_references": [
+      "https://huggingface.co/Kai9987kai/SONAPSE-NEXUS"
+    ]
+  },
+  {
+    "name": "SONAPSE-ONEIRIS",
+    "url": "https://github.com/kai9987kai/SONAPSE-ONEIRIS",
+    "commit": "941675510fc2b5bec17d763f97f879a3acdd1736",
+    "files": {
+      "README.md": "ffabbcdfeb747c59547f02f395f7b7884197e66b0b51bacdfdd4753ebdfec491",
+      "LICENSE": "5d835d105b8cf9883f75c3cd0e9b1ee3a442475de6c8eacd23993f8d476214cb"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [
+      "models/pixel-encoder.npz"
+    ],
+    "hf_references": []
+  },
+  {
+    "name": "SONAPSE-ORIGIN",
+    "url": "https://github.com/kai9987kai/SONAPSE-ORIGIN",
+    "commit": "888b4ea187e9081efc307ecf30f5a2f8d2bab829",
+    "files": {
+      "README.md": "a7b3ecd52e41d82d0223448062738eb00d7eee37d11d36031257212ae6c91218",
+      "LICENSE": "f258c3a8dc0586371c87ae0d15cbf8404f6ca7c8609099b795b279f4d3b149a4"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [],
+    "hf_references": [
+      "https://huggingface.co/Kai9987kai/SONAPSE-ORIGIN"
+    ]
+  },
+  {
+    "name": "SONAPSE-PICO",
+    "url": "https://github.com/kai9987kai/SONAPSE-PICO",
+    "commit": "fce93a2b2f1f2720658cb821a4a08e1d03bb2ace",
+    "files": {
+      "README.md": "9bdd4220760c4523af8bc7b6c493e7da987631bd716ccc6d4c95e2f3b693e196",
+      "LICENSE": "f258c3a8dc0586371c87ae0d15cbf8404f6ca7c8609099b795b279f4d3b149a4",
+      "exports/pico-1/manifest.json": "3b8cca2f0d40fc8aa849abcac64247150fecb033f2fe50a6ef7ce8f4f2769f4e",
+      "exports/pico-1/model.pico": "96d2bff1aaeb945320215af62a3177dcd7e0a8044672be3bb8895ea24dfc12a5"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [
+      "exports/pico-1/model.pico",
+      "exports/pico-3/model.pico",
+      "exports/pico-5/model.pico",
+      "reports/raw/compress_gru256C.jsonl",
+      "reports/raw/compress_gru512A.jsonl",
+      "reports/raw/compress_gru64C.jsonl",
+      "reports/raw/compress_gru768A.jsonl",
+      "reports/raw/ladder_connectome16_A-B-C-C_shuf-C_learn.jsonl",
+      "reports/raw/ladder_gru128_A-C.jsonl",
+      "reports/raw/ladder_gru16_A-C.jsonl",
+      "reports/raw/ladder_gru256_A-C.jsonl",
+      "reports/raw/ladder_gru32_A-C.jsonl",
+      "reports/raw/ladder_gru512_A.jsonl",
+      "reports/raw/ladder_gru64_A-B-C-C_shuf-C_learn.jsonl",
+      "reports/raw/ladder_gru768_A.jsonl"
+    ],
+    "hf_references": []
+  },
+  {
+    "name": "SONAPSE-PLATONIC",
+    "url": "https://github.com/kai9987kai/SONAPSE-PLATONIC",
+    "commit": "a9c86fb85e6c1f1356f9390bca7bc12781eafc03",
+    "files": {
+      "README.md": "f530421e804274d74ba6d7fd643b55e790bc716a4d430e475e6667a5554c033c",
+      "LICENSE": "d6c9827e07b0e8f54f55a9cee9d1b5c41419ce4c4e9e1c229391fe16bac247ed"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [
+      "evidence_export/lineage.jsonl"
+    ],
+    "hf_references": []
+  },
+  {
+    "name": "SONAPSE-RECURSION",
+    "url": "https://github.com/kai9987kai/SONAPSE-RECURSION",
+    "commit": "67753d7bd0156a0722649794a1dad93d6142e768",
+    "files": {
+      "README.md": "dd17a92c0cb4e8f06054dea7470f349fbface0bf5885d2206bbda6186e65d8ab",
+      "LICENSE": "f258c3a8dc0586371c87ae0d15cbf8404f6ca7c8609099b795b279f4d3b149a4"
+    },
+    "license": "LICENSE",
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [],
+    "hf_references": []
+  },
+  {
+    "name": "SONAPSE-SUPERMIX-PROMETHEAN",
+    "url": "https://github.com/kai9987kai/SONAPSE-SUPERMIX-PROMETHEAN",
+    "commit": "1c66983b042a30e2a34966ef993a3425a9051d6d",
+    "files": {
+      "README.md": "9be2493901d9d12adb832f14a180223edc53d6348039cdf8a154735c3cdb562e"
+    },
+    "license": null,
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [
+      "checkpoints/live/promethean_live_nodepert_20261202-230524.npz",
+      "checkpoints/live/promethean_live_nodepert_20261202-230524_int8.npz",
+      "checkpoints/promethean_seed_nano_dust_s0.npz",
+      "checkpoints/promethean_seed_nano_dust_s1.npz",
+      "checkpoints/promethean_seed_nano_dust_s2.npz",
+      "checkpoints/promethean_seed_nano_dust_s3.npz",
+      "checkpoints/promethean_seed_nano_dust_s4.npz",
+      "checkpoints/promethean_seed_nano_s0.npz",
+      "checkpoints/promethean_seed_nano_s1.npz",
+      "checkpoints/promethean_seed_nano_s2.npz",
+      "checkpoints/promethean_seed_nano_s3.npz",
+      "checkpoints/promethean_seed_nano_s4.npz",
+      "reports/pipeline_log.jsonl"
+    ],
+    "hf_references": []
+  },
+  {
+    "name": "SUPERMIX-central",
+    "url": "https://github.com/kai9987kai/SUPERMIX-central",
+    "commit": "0cee80b1fa805684d5f6219c92d8f22e177a7611",
+    "files": {
+      "README.md": "ceaff46bf1b5d6865dd275532d66df2fa5dabf3ba02f869ef217f29e1fdb995d",
+      "RESEARCH_INDEX.md": "40bf7dd12681664bbdf01876f431b2a3b49dc1ea0aa08b48d2b9c34f8047ff18"
+    },
+    "license": null,
+    "class_": "Exploratory evidence",
+    "scope": "README and tracked artifact inventory; experiment claims require replay",
+    "artifact_examples": [
+      "research/campaign_iv/supermix_eval_sets/level_A.jsonl",
+      "research/campaign_iv/supermix_eval_sets/level_B.jsonl",
+      "research/campaign_iv/supermix_eval_sets/level_C.jsonl",
+      "research/campaign_iv/supermix_eval_sets/level_D.jsonl",
+      "research/campaign_iv/supermix_eval_sets/level_E.jsonl"
+    ],
+    "hf_references": []
+  }
+]
