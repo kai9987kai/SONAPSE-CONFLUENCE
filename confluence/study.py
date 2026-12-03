@@ -22,6 +22,20 @@ OBJECTS = VOCAB[10:18]
 PLACES = ["left", "right", "north", "south"]
 
 
+
+def domain_metadata(domain):
+    if domain == "language":
+        return {"domain": domain, "vocabulary": VOCAB, "input_labels": VOCAB,
+                "output_labels": VOCAB, "tokenization": "lowercase, whitespace-delimited",
+                "start_token": "<start>", "end_token": "<end>"}
+    if domain == "environment":
+        return {"domain": domain,
+                "input_labels": ["left sign", "right sign", "corridor", "junction",
+                                 "light 1", "light 2", "light 3", "light 4"],
+                "output_labels": ["left", "right"], "steps": 12}
+    raise ValueError("Unknown domain")
+
+
 def digest(a):
     return hashlib.sha256(np.ascontiguousarray(a).tobytes()).hexdigest()
 
