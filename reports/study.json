@@ -1,0 +1,1797 @@
+{
+  "source_commit": "132b55b0e05414250f8948a24abf56b1658ea3d6",
+  "source_sha256": "78fdbdbf0a8034ffa8d82f6ac5a2438ad1eafc1e005e52dafc1f7e148a5b4b66",
+  "configuration": {
+    "seeds": [
+      11,
+      23,
+      37,
+      53,
+      71
+    ],
+    "steps": 300,
+    "hidden": 32,
+    "batch_size": 64,
+    "optimizer": "Adam",
+    "lr": 0.012
+  },
+  "configuration_sha256": "b35815508232a3bb34abc36b7f8b51fcbcd7017fe8f1817dc24957ebd6c76b66",
+  "python": "3.12.10",
+  "numpy": "2.4.3",
+  "torch": "2.11.0+cpu",
+  "hardware": "ARMv8 (64-bit) Family 8 Model 1 Revision 201, Qualcomm Technologies Inc",
+  "threads": 1,
+  "domains": {
+    "environment": {
+      "runs": [
+        {
+          "seed": 11,
+          "training_seconds": 0.8889515000046231,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 1378,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 0.6790013909339905,
+              "validation": {
+                "loss": 0.7835768985795847,
+                "accuracy": 0.4583333333333333
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 0.00024072907399386168,
+              "validation": {
+                "loss": 0.00010628240870424902,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 5.360152863431722e-05,
+              "validation": {
+                "loss": 5.3320878541034285e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 4.896954487776384e-05,
+              "validation": {
+                "loss": 4.7617839736681166e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 3.9923132135299966e-05,
+              "validation": {
+                "loss": 4.158110867625715e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 3.879813812091015e-05,
+              "validation": {
+                "loss": 3.755588603500685e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 3.406159521546215e-05,
+              "validation": {
+                "loss": 3.383275900402689e-05,
+                "accuracy": 1.0
+              }
+            }
+          ],
+          "test": {
+            "loss": 3.3688129972986116e-05,
+            "accuracy": 1.0
+          },
+          "robustness": [
+            {
+              "noise": 0,
+              "raw": 1.0,
+              "filtered": 1.0,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.01,
+              "raw": 0.984375,
+              "filtered": 0.984375,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.025,
+              "raw": 0.9765625,
+              "filtered": 0.9765625,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.05,
+              "raw": 0.9375,
+              "filtered": 0.9375,
+              "majority_oracle_free": 0.9973958333333334,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.1,
+              "raw": 0.9010416666666666,
+              "filtered": 0.9010416666666666,
+              "majority_oracle_free": 0.9713541666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.2,
+              "raw": 0.7890625,
+              "filtered": 0.7890625,
+              "majority_oracle_free": 0.8697916666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            }
+          ]
+        },
+        {
+          "seed": 23,
+          "training_seconds": 0.8791254999960074,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 1378,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 0.6967315077781677,
+              "validation": {
+                "loss": 0.703056114859358,
+                "accuracy": 0.5729166666666666
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 6.951328396098688e-05,
+              "validation": {
+                "loss": 7.641584428858024e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 4.721505683846772e-05,
+              "validation": {
+                "loss": 5.307053067497778e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 4.178755625616759e-05,
+              "validation": {
+                "loss": 4.53289988098128e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 3.731180549948476e-05,
+              "validation": {
+                "loss": 3.871212968215221e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 3.231264417991042e-05,
+              "validation": {
+                "loss": 3.374437874235581e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 2.822611713781953e-05,
+              "validation": {
+                "loss": 2.9600304772522084e-05,
+                "accuracy": 1.0
+              }
+            }
+          ],
+          "test": {
+            "loss": 2.875238259591384e-05,
+            "accuracy": 1.0
+          },
+          "robustness": [
+            {
+              "noise": 0,
+              "raw": 1.0,
+              "filtered": 1.0,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.01,
+              "raw": 0.984375,
+              "filtered": 0.984375,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.025,
+              "raw": 0.9765625,
+              "filtered": 0.9765625,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.05,
+              "raw": 0.9375,
+              "filtered": 0.9375,
+              "majority_oracle_free": 0.9973958333333334,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.1,
+              "raw": 0.9010416666666666,
+              "filtered": 0.9010416666666666,
+              "majority_oracle_free": 0.9713541666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.2,
+              "raw": 0.7942708333333334,
+              "filtered": 0.7942708333333334,
+              "majority_oracle_free": 0.8697916666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            }
+          ],
+          "alignment_to_first_seed": {
+            "accuracy": {
+              "unaligned": 1.0,
+              "full": 1.0,
+              "rank2": 1.0,
+              "ridge_adapter": 1.0,
+              "native": 1.0,
+              "refit_readout": 1.0
+            },
+            "full_minus_unaligned": {
+              "delta": 0.0,
+              "ci95_episode_bootstrap": [
+                0.0,
+                0.0
+              ],
+              "wins": 0,
+              "losses": 0
+            },
+            "singular_values": [
+              6863.161387833869,
+              20.796027005150133,
+              14.885625605431917,
+              4.447284823566601,
+              2.695279051462969,
+              2.0912531569939636,
+              0.27538502755128214,
+              0.2502905023144471,
+              0.22009592891659258,
+              0.06141297137702493,
+              0.033660458644128276,
+              0.01081976456662283,
+              0.006445847220721225,
+              0.0034829824558581398,
+              0.00253630552783158,
+              0.0015344297249318254,
+              0.0013088143194447041,
+              0.0007781787932593213,
+              0.0006328748977230777,
+              0.0002900006269974841,
+              0.00015064017100037514,
+              7.83202231401601e-05,
+              2.1499902806801274e-05,
+              1.7938973622365737e-05,
+              1.0339567171899653e-05,
+              9.307381418704998e-06,
+              4.31725084333127e-06,
+              1.1982167038140568e-06,
+              8.855785358948921e-07,
+              8.038052183474401e-07,
+              3.399889605873586e-07,
+              3.3901260222762357e-08
+            ]
+          }
+        },
+        {
+          "seed": 37,
+          "training_seconds": 1.0623198999965098,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 1378,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 0.7161190509796143,
+              "validation": {
+                "loss": 0.6892151575163253,
+                "accuracy": 0.5520833333333334
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 3.343019125168212e-05,
+              "validation": {
+                "loss": 3.289255550804187e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 2.730043161136564e-05,
+              "validation": {
+                "loss": 2.7173165025765164e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 2.5063429347937927e-05,
+              "validation": {
+                "loss": 2.4970580167246045e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 2.28637145482935e-05,
+              "validation": {
+                "loss": 2.2778137605252623e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 2.0790619601029903e-05,
+              "validation": {
+                "loss": 2.0690412423180615e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 1.8806953448802233e-05,
+              "validation": {
+                "loss": 1.8763933514292726e-05,
+                "accuracy": 1.0
+              }
+            }
+          ],
+          "test": {
+            "loss": 1.8791160943979146e-05,
+            "accuracy": 1.0
+          },
+          "robustness": [
+            {
+              "noise": 0,
+              "raw": 1.0,
+              "filtered": 1.0,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.01,
+              "raw": 0.984375,
+              "filtered": 0.984375,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.025,
+              "raw": 0.9765625,
+              "filtered": 0.9765625,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.05,
+              "raw": 0.9375,
+              "filtered": 0.9375,
+              "majority_oracle_free": 0.9973958333333334,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.1,
+              "raw": 0.9010416666666666,
+              "filtered": 0.9010416666666666,
+              "majority_oracle_free": 0.9713541666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.2,
+              "raw": 0.7916666666666666,
+              "filtered": 0.7916666666666666,
+              "majority_oracle_free": 0.8697916666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            }
+          ],
+          "alignment_to_first_seed": {
+            "accuracy": {
+              "unaligned": 0.0,
+              "full": 1.0,
+              "rank2": 1.0,
+              "ridge_adapter": 1.0,
+              "native": 1.0,
+              "refit_readout": 1.0
+            },
+            "full_minus_unaligned": {
+              "delta": 1.0,
+              "ci95_episode_bootstrap": [
+                1.0,
+                1.0
+              ],
+              "wins": 384,
+              "losses": 0
+            },
+            "singular_values": [
+              7248.335880599834,
+              5.116029958061977,
+              1.5817156687005558,
+              0.5975277526409865,
+              0.056414558521837826,
+              0.00983783085604991,
+              0.004161906023828534,
+              0.003547531851237094,
+              0.0020791585635047427,
+              0.0011538034986589818,
+              0.0004977175759136419,
+              0.00019438197420885194,
+              0.00011197588235804291,
+              7.819301545791411e-05,
+              6.78636841136045e-05,
+              3.1281301187744464e-05,
+              2.2173467265906712e-05,
+              1.6490151589074473e-05,
+              9.739681961634015e-06,
+              6.508339860648397e-06,
+              5.401470717943666e-06,
+              2.9612776330504345e-06,
+              2.185259906178311e-06,
+              1.3110844894720055e-06,
+              9.576834228163214e-07,
+              8.572207104396029e-07,
+              2.2220420532389563e-07,
+              1.725371420269675e-07,
+              8.030826005160102e-08,
+              1.6754110587800344e-08,
+              1.3086198993148456e-08,
+              2.180227579800575e-09
+            ]
+          }
+        },
+        {
+          "seed": 53,
+          "training_seconds": 0.9424510000098962,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 1378,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 0.7098026275634766,
+              "validation": {
+                "loss": 0.7234375367952696,
+                "accuracy": 0.4375
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 6.482532626250759e-05,
+              "validation": {
+                "loss": 6.415555806680083e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 4.5523865992436185e-05,
+              "validation": {
+                "loss": 4.648905004025357e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 4.1323790355818346e-05,
+              "validation": {
+                "loss": 4.1469097287311344e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 3.7306210288079455e-05,
+              "validation": {
+                "loss": 3.6892966885510816e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 3.330353138153441e-05,
+              "validation": {
+                "loss": 3.2804998991666855e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 2.9613755032187328e-05,
+              "validation": {
+                "loss": 2.9217167494667887e-05,
+                "accuracy": 1.0
+              }
+            }
+          ],
+          "test": {
+            "loss": 2.939909606049812e-05,
+            "accuracy": 1.0
+          },
+          "robustness": [
+            {
+              "noise": 0,
+              "raw": 1.0,
+              "filtered": 1.0,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.01,
+              "raw": 0.984375,
+              "filtered": 0.984375,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.025,
+              "raw": 0.9765625,
+              "filtered": 0.9765625,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.05,
+              "raw": 0.9375,
+              "filtered": 0.9375,
+              "majority_oracle_free": 0.9973958333333334,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.1,
+              "raw": 0.9010416666666666,
+              "filtered": 0.9010416666666666,
+              "majority_oracle_free": 0.9713541666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.2,
+              "raw": 0.7942708333333334,
+              "filtered": 0.7942708333333334,
+              "majority_oracle_free": 0.8697916666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            }
+          ],
+          "alignment_to_first_seed": {
+            "accuracy": {
+              "unaligned": 0.0,
+              "full": 1.0,
+              "rank2": 1.0,
+              "ridge_adapter": 1.0,
+              "native": 1.0,
+              "refit_readout": 1.0
+            },
+            "full_minus_unaligned": {
+              "delta": 1.0,
+              "ci95_episode_bootstrap": [
+                1.0,
+                1.0
+              ],
+              "wins": 384,
+              "losses": 0
+            },
+            "singular_values": [
+              6876.016952576887,
+              12.916245212388072,
+              7.924646296544659,
+              4.247736945073282,
+              3.2544733718489365,
+              1.300048100470829,
+              0.4488801129523569,
+              0.29063877653812786,
+              0.08341864077799387,
+              0.03688873760622562,
+              0.02495204164236171,
+              0.007616880219410759,
+              0.006279722957741939,
+              0.0031643092174392976,
+              0.0020805805457112655,
+              0.0010526547806112493,
+              0.0008231964498947378,
+              0.0005637316848508278,
+              0.00018462722417421536,
+              0.00015533551840610335,
+              0.0001005193167161621,
+              7.531254392669868e-05,
+              6.63437165000334e-05,
+              3.346337161802953e-05,
+              2.502663599035965e-05,
+              6.113918549838314e-06,
+              5.31994506108812e-06,
+              2.9124421910304357e-06,
+              1.035426282124227e-06,
+              5.185377892740209e-07,
+              3.356324368787873e-07,
+              1.425218604802644e-07
+            ]
+          }
+        },
+        {
+          "seed": 71,
+          "training_seconds": 0.9238447999960044,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 1378,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 0.7248461246490479,
+              "validation": {
+                "loss": 0.7123321330962549,
+                "accuracy": 0.5364583333333334
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 5.702883208869025e-05,
+              "validation": {
+                "loss": 5.535707677478663e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 4.1755902202567086e-05,
+              "validation": {
+                "loss": 4.168723882294091e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 3.813506555161439e-05,
+              "validation": {
+                "loss": 3.812761035521956e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 3.517171353450976e-05,
+              "validation": {
+                "loss": 3.4638198044294224e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 3.176317841280252e-05,
+              "validation": {
+                "loss": 3.133711320260248e-05,
+                "accuracy": 1.0
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 2.907919406425208e-05,
+              "validation": {
+                "loss": 2.831089447257304e-05,
+                "accuracy": 1.0
+              }
+            }
+          ],
+          "test": {
+            "loss": 2.8666092472503097e-05,
+            "accuracy": 1.0
+          },
+          "robustness": [
+            {
+              "noise": 0,
+              "raw": 1.0,
+              "filtered": 1.0,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.01,
+              "raw": 0.9895833333333334,
+              "filtered": 0.9895833333333334,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.025,
+              "raw": 0.9817708333333334,
+              "filtered": 0.9817708333333334,
+              "majority_oracle_free": 1.0,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.05,
+              "raw": 0.96875,
+              "filtered": 0.96875,
+              "majority_oracle_free": 0.9973958333333334,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.1,
+              "raw": 0.9270833333333334,
+              "filtered": 0.9270833333333334,
+              "majority_oracle_free": 0.9713541666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            },
+            {
+              "noise": 0.2,
+              "raw": 0.8125,
+              "filtered": 0.8125,
+              "majority_oracle_free": 0.8697916666666666,
+              "filter_minus_raw": {
+                "delta": 0.0,
+                "ci95_episode_bootstrap": [
+                  0.0,
+                  0.0
+                ],
+                "wins": 0,
+                "losses": 0
+              }
+            }
+          ],
+          "alignment_to_first_seed": {
+            "accuracy": {
+              "unaligned": 0.0,
+              "full": 1.0,
+              "rank2": 1.0,
+              "ridge_adapter": 1.0,
+              "native": 1.0,
+              "refit_readout": 1.0
+            },
+            "full_minus_unaligned": {
+              "delta": 1.0,
+              "ci95_episode_bootstrap": [
+                1.0,
+                1.0
+              ],
+              "wins": 384,
+              "losses": 0
+            },
+            "singular_values": [
+              7219.162281306737,
+              8.69974190017267,
+              2.986895723024346,
+              2.618474296443519,
+              0.6397010260127707,
+              0.14379327569168202,
+              0.09624765824112515,
+              0.028612655800477674,
+              0.025151961958700897,
+              0.007759825423991906,
+              0.005469654588721767,
+              0.0015180694475823747,
+              0.0008783438026902517,
+              0.0006570005895951765,
+              0.0003719036588843421,
+              0.00021334784972639088,
+              0.00014019147074469974,
+              0.0001054128497317895,
+              5.095319790329576e-05,
+              4.199787339532412e-05,
+              3.728321921283449e-05,
+              2.329792872582651e-05,
+              1.77253165766661e-05,
+              3.948077369721533e-06,
+              3.367450697724165e-06,
+              2.2230625140250808e-06,
+              8.287749884088925e-07,
+              6.666306895612442e-07,
+              5.850765871904267e-07,
+              2.2616377511549256e-07,
+              9.91807737248247e-08,
+              1.892093356860034e-08
+            ]
+          }
+        }
+      ],
+      "export_seed": 11,
+      "npz_bytes": 6714,
+      "export_sha256": "e685311a0141bb375960c570abdeb4a74ddd96aaa77154cf76b4745f5feea5aa"
+    },
+    "language": {
+      "runs": [
+        {
+          "seed": 11,
+          "training_seconds": 1.3083227000024635,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 2876,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 3.345730781555176,
+              "validation": {
+                "loss": 3.233801882506661,
+                "accuracy": 0.22106481481481483
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 0.8242511749267578,
+              "validation": {
+                "loss": 0.8357518546664855,
+                "accuracy": 0.6203703703703703
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 1.0197844505310059,
+              "validation": {
+                "loss": 0.8201814029838496,
+                "accuracy": 0.6336805555555556
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 0.8147516846656799,
+              "validation": {
+                "loss": 0.8233983607882444,
+                "accuracy": 0.6310763888888888
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 0.8038418292999268,
+              "validation": {
+                "loss": 0.8266995440435198,
+                "accuracy": 0.6325231481481481
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 0.8017101287841797,
+              "validation": {
+                "loss": 0.8147839144087848,
+                "accuracy": 0.6374421296296297
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 0.7870566844940186,
+              "validation": {
+                "loss": 0.8121403413036234,
+                "accuracy": 0.6467013888888888
+              }
+            }
+          ],
+          "test": {
+            "loss": 0.8123589600927011,
+            "accuracy": 0.6368634259259259
+          },
+          "language": {
+            "next_token": {
+              "loss": 0.8123589600927011,
+              "accuracy": 0.6368634259259259
+            },
+            "bits_per_token": 1.1719862431474553,
+            "bigram": {
+              "loss": 1.103803240298613,
+              "accuracy": 0.5121527777777778
+            },
+            "answer_exact_match": 0.23697916666666666,
+            "context_swap_both_correct": 0.0,
+            "examples": [
+              {
+                "prompt": "<start> bo put gray in left . flo put gold in north . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put blue in right . flo put pink in south . where is pink ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put jade in north . di put gray in left . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> bo put red in south . hal put teal in north . where is red ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> hal put red in south . cy put pink in north . where is pink ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> cy put pearl in right . bo put gray in north . where is pearl ?",
+                "expected": "right",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put pearl in south . flo put jade in north . where is pearl ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put red in north . bo put teal in right . where is red ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "seed": 23,
+          "training_seconds": 1.3476432000024943,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 2876,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 3.305255889892578,
+              "validation": {
+                "loss": 3.1636326306549587,
+                "accuracy": 0.31655092592592593
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 0.8302638530731201,
+              "validation": {
+                "loss": 0.8379065857191041,
+                "accuracy": 0.6215277777777778
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 0.8144071102142334,
+              "validation": {
+                "loss": 0.8251954078339249,
+                "accuracy": 0.6302083333333334
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 0.8184794187545776,
+              "validation": {
+                "loss": 0.8276164392017138,
+                "accuracy": 0.6218171296296297
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 0.8180120587348938,
+              "validation": {
+                "loss": 0.827414122898754,
+                "accuracy": 0.6238425925925926
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 0.8073057532310486,
+              "validation": {
+                "loss": 0.8101789286036094,
+                "accuracy": 0.6374421296296297
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 0.8140844702720642,
+              "validation": {
+                "loss": 0.8241575173878969,
+                "accuracy": 0.6206597222222222
+              }
+            }
+          ],
+          "test": {
+            "loss": 0.8151315063246387,
+            "accuracy": 0.6260127314814815
+          },
+          "language": {
+            "next_token": {
+              "loss": 0.8151315063246387,
+              "accuracy": 0.6260127314814815
+            },
+            "bits_per_token": 1.175986181846907,
+            "bigram": {
+              "loss": 1.103803240298613,
+              "accuracy": 0.5121527777777778
+            },
+            "answer_exact_match": 0.23177083333333334,
+            "context_swap_both_correct": 0.010416666666666666,
+            "examples": [
+              {
+                "prompt": "<start> bo put gray in left . flo put gold in north . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put blue in right . flo put pink in south . where is pink ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put jade in north . di put gray in left . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> bo put red in south . hal put teal in north . where is red ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> hal put red in south . cy put pink in north . where is pink ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> cy put pearl in right . bo put gray in north . where is pearl ?",
+                "expected": "right",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put pearl in south . flo put jade in north . where is pearl ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put red in north . bo put teal in right . where is red ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "seed": 37,
+          "training_seconds": 1.3238351999898441,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 2876,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 3.2685728073120117,
+              "validation": {
+                "loss": 3.1261270854710093,
+                "accuracy": 0.39525462962962965
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 0.8269882202148438,
+              "validation": {
+                "loss": 0.8329475045338368,
+                "accuracy": 0.6232638888888888
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 0.8174790143966675,
+              "validation": {
+                "loss": 0.8285400818946718,
+                "accuracy": 0.6157407407407407
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 0.8153428435325623,
+              "validation": {
+                "loss": 0.8376931404528224,
+                "accuracy": 0.6171875
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 0.8161554932594299,
+              "validation": {
+                "loss": 0.8352414125105383,
+                "accuracy": 0.6189236111111112
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 0.8137290477752686,
+              "validation": {
+                "loss": 0.818966033502533,
+                "accuracy": 0.6278935185185185
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 0.8101809620857239,
+              "validation": {
+                "loss": 0.8160843928309952,
+                "accuracy": 0.6339699074074074
+              }
+            }
+          ],
+          "test": {
+            "loss": 0.8227100360373735,
+            "accuracy": 0.6281828703703703
+          },
+          "language": {
+            "next_token": {
+              "loss": 0.8227100360373735,
+              "accuracy": 0.6281828703703703
+            },
+            "bits_per_token": 1.1869196890806992,
+            "bigram": {
+              "loss": 1.103803240298613,
+              "accuracy": 0.5121527777777778
+            },
+            "answer_exact_match": 0.2682291666666667,
+            "context_swap_both_correct": 0.0,
+            "examples": [
+              {
+                "prompt": "<start> bo put gray in left . flo put gold in north . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put blue in right . flo put pink in south . where is pink ?",
+                "expected": "south",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put jade in north . di put gray in left . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> bo put red in south . hal put teal in north . where is red ?",
+                "expected": "south",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> hal put red in south . cy put pink in north . where is pink ?",
+                "expected": "north",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> cy put pearl in right . bo put gray in north . where is pearl ?",
+                "expected": "right",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put pearl in south . flo put jade in north . where is pearl ?",
+                "expected": "south",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put red in north . bo put teal in right . where is red ?",
+                "expected": "north",
+                "generation": [
+                  "right",
+                  "<end>"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "seed": 53,
+          "training_seconds": 1.3561719999997877,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 2876,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 3.334865093231201,
+              "validation": {
+                "loss": 3.2225785344511775,
+                "accuracy": 0.15885416666666666
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 0.8208385109901428,
+              "validation": {
+                "loss": 0.8267877199014032,
+                "accuracy": 0.6200810185185185
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 0.8175626993179321,
+              "validation": {
+                "loss": 0.8202746597196173,
+                "accuracy": 0.6281828703703703
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 0.8098379373550415,
+              "validation": {
+                "loss": 0.8218223816475889,
+                "accuracy": 0.6290509259259259
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 0.7957381010055542,
+              "validation": {
+                "loss": 0.8333082268597004,
+                "accuracy": 0.6223958333333334
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 0.7956501245498657,
+              "validation": {
+                "loss": 0.8179396740309417,
+                "accuracy": 0.6313657407407407
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 0.8010581731796265,
+              "validation": {
+                "loss": 0.8220471531313792,
+                "accuracy": 0.6357060185185185
+              }
+            }
+          ],
+          "test": {
+            "loss": 0.8211246790169547,
+            "accuracy": 0.6297743055555556
+          },
+          "language": {
+            "next_token": {
+              "loss": 0.8211246790169547,
+              "accuracy": 0.6297743055555556
+            },
+            "bits_per_token": 1.1846325023693025,
+            "bigram": {
+              "loss": 1.103803240298613,
+              "accuracy": 0.5121527777777778
+            },
+            "answer_exact_match": 0.2838541666666667,
+            "context_swap_both_correct": 0.013020833333333334,
+            "examples": [
+              {
+                "prompt": "<start> bo put gray in left . flo put gold in north . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put blue in right . flo put pink in south . where is pink ?",
+                "expected": "south",
+                "generation": [
+                  "left",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put jade in north . di put gray in left . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> bo put red in south . hal put teal in north . where is red ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> hal put red in south . cy put pink in north . where is pink ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> cy put pearl in right . bo put gray in north . where is pearl ?",
+                "expected": "right",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put pearl in south . flo put jade in north . where is pearl ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put red in north . bo put teal in right . where is red ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "seed": 71,
+          "training_seconds": 1.4357017000002088,
+          "steps": 300,
+          "examples_seen": 19200,
+          "parameters": 2876,
+          "curve": [
+            {
+              "step": 1,
+              "batch_loss": 3.3650457859039307,
+              "validation": {
+                "loss": 3.2331784344735612,
+                "accuracy": 0.19299768518518517
+              }
+            },
+            {
+              "step": 50,
+              "batch_loss": 0.8338768482208252,
+              "validation": {
+                "loss": 0.8270876086700383,
+                "accuracy": 0.6351273148148148
+              }
+            },
+            {
+              "step": 100,
+              "batch_loss": 0.8152161240577698,
+              "validation": {
+                "loss": 0.8275940204342357,
+                "accuracy": 0.6140046296296297
+              }
+            },
+            {
+              "step": 150,
+              "batch_loss": 0.8156853318214417,
+              "validation": {
+                "loss": 0.8222370024791333,
+                "accuracy": 0.6261574074074074
+              }
+            },
+            {
+              "step": 200,
+              "batch_loss": 0.8143877983093262,
+              "validation": {
+                "loss": 0.8213925089641826,
+                "accuracy": 0.6296296296296297
+              }
+            },
+            {
+              "step": 250,
+              "batch_loss": 0.8152127861976624,
+              "validation": {
+                "loss": 0.8159628045813124,
+                "accuracy": 0.6359953703703703
+              }
+            },
+            {
+              "step": 300,
+              "batch_loss": 0.823171854019165,
+              "validation": {
+                "loss": 0.8317268224303918,
+                "accuracy": 0.6290509259259259
+              }
+            }
+          ],
+          "test": {
+            "loss": 0.8255449772720638,
+            "accuracy": 0.6345486111111112
+          },
+          "language": {
+            "next_token": {
+              "loss": 0.8255449772720638,
+              "accuracy": 0.6345486111111112
+            },
+            "bits_per_token": 1.1910096447411984,
+            "bigram": {
+              "loss": 1.103803240298613,
+              "accuracy": 0.5121527777777778
+            },
+            "answer_exact_match": 0.22916666666666666,
+            "context_swap_both_correct": 0.0,
+            "examples": [
+              {
+                "prompt": "<start> bo put gray in left . flo put gold in north . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put blue in right . flo put pink in south . where is pink ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put jade in north . di put gray in left . where is gray ?",
+                "expected": "left",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> bo put red in south . hal put teal in north . where is red ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> hal put red in south . cy put pink in north . where is pink ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> cy put pearl in right . bo put gray in north . where is pearl ?",
+                "expected": "right",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> eli put pearl in south . flo put jade in north . where is pearl ?",
+                "expected": "south",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              },
+              {
+                "prompt": "<start> ada put red in north . bo put teal in right . where is red ?",
+                "expected": "north",
+                "generation": [
+                  "north",
+                  "<end>"
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "export_seed": 11,
+      "npz_bytes": 12706,
+      "export_sha256": "38f919308001effac79f0ce6c1ca754e8e8c354d144a24001f282b49dfa7722c"
+    }
+  }
+}

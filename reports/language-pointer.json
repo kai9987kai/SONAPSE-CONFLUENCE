@@ -1,0 +1,90 @@
+{
+  "protocol": "Structured question suffix, learned lookup table, key/value lag two. Scores only answer slot.",
+  "seeds": [
+    {
+      "seed": 11,
+      "answer_accuracy": 1.0,
+      "answer_bits": 0.0033848097765181995,
+      "swap_both_correct": 1.0,
+      "masked_query_accuracy": 0.0,
+      "query_effect": {
+        "delta": 1.0,
+        "ci95_episode_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "wins": 384,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 23,
+      "answer_accuracy": 1.0,
+      "answer_bits": 0.0035598203337940787,
+      "swap_both_correct": 1.0,
+      "masked_query_accuracy": 0.0,
+      "query_effect": {
+        "delta": 1.0,
+        "ci95_episode_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "wins": 384,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 37,
+      "answer_accuracy": 1.0,
+      "answer_bits": 0.0035636186004682525,
+      "swap_both_correct": 1.0,
+      "masked_query_accuracy": 0.0,
+      "query_effect": {
+        "delta": 1.0,
+        "ci95_episode_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "wins": 384,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 53,
+      "answer_accuracy": 1.0,
+      "answer_bits": 0.003542922964081093,
+      "swap_both_correct": 1.0,
+      "masked_query_accuracy": 0.0,
+      "query_effect": {
+        "delta": 1.0,
+        "ci95_episode_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "wins": 384,
+        "losses": 0
+      }
+    },
+    {
+      "seed": 71,
+      "answer_accuracy": 1.0,
+      "answer_bits": 0.003442943450448458,
+      "swap_both_correct": 1.0,
+      "masked_query_accuracy": 0.0,
+      "query_effect": {
+        "delta": 1.0,
+        "ci95_episode_bootstrap": [
+          1.0,
+          1.0
+        ],
+        "wins": 384,
+        "losses": 0
+      }
+    }
+  ],
+  "model_sha256": "6b27356dde498ee2947c9da5badfa99d0b90290c9b685563c144210d5917f82e",
+  "package_npz_bytes": 3408,
+  "runtime_requires_vocab": true,
+  "train_steps": 150,
+  "batch_size": 64
+}

@@ -1,0 +1,54 @@
+{
+  "language": {
+    "train": {
+      "seed": 3101,
+      "examples": 1536,
+      "input_sha256": "896e55dc71f75a281cda026e017c55c541d10d5485e2ec231ef2045e1136b269",
+      "label_sha256": "d2095f1d4712ef75fbd3a220b3fc6ee28ca2927655bdfb804f59dc1be2ffd178"
+    },
+    "validation": {
+      "seed": 5101,
+      "examples": 192,
+      "input_sha256": "a8f41b3ef105d0eca77dd7932129bafe5d93f2e91f5bd147ef95c238e09fc1e8",
+      "label_sha256": "b9c84f45ab32dc3dec359e95d08b3a7a9a36c3dbf49e0908bb3ff210cd9bcef8"
+    },
+    "calibration": {
+      "seed": 7101,
+      "examples": 256,
+      "input_sha256": "eeb660b719b2577dd5509735dafd84d70277ec031944613b3c11721defe42855",
+      "label_sha256": "6283ead8c11509d4e14176e417a2c6303f67c5e5cfd8b5a6c8fabfb124f547bc"
+    },
+    "test": {
+      "seed": 9101,
+      "examples": 384,
+      "input_sha256": "f2b1b0a00b73550e7d5ccd8bf914431490f2a452db0a03c819dc2f12349b2553",
+      "label_sha256": "4c3dd30c356daffb7dab3e270623cd9b87c70c13a5d1e3040a817664d468ecdf"
+    }
+  },
+  "environment": {
+    "train": {
+      "seed": 3101,
+      "examples": 1536,
+      "input_sha256": "5cf0e857371504e935ef36e6bc628030e2f5393b00b20645a27059f0bb729bd6",
+      "label_sha256": "ff69827f04453db33df7623ca2363e3e118f7231f91b97c4968f85399f46cc3d"
+    },
+    "validation": {
+      "seed": 5101,
+      "examples": 192,
+      "input_sha256": "a7ea7131b2231773e36f63e87da9464db1bf7cf7a0ecf8ce541338f7a65a1b5d",
+      "label_sha256": "9616538dd9df6fed800d00be10165e90725b653beb89b779d683b61441875868"
+    },
+    "calibration": {
+      "seed": 7101,
+      "examples": 256,
+      "input_sha256": "75273e934b44761bad4fbe5dd77764756b7b28742aa0047fb35a09758837c1a9",
+      "label_sha256": "9a72b3485bec7f1bcc056387fd96970e636ed55026bd6a7ef174253787598ca9"
+    },
+    "test": {
+      "seed": 9101,
+      "examples": 384,
+      "input_sha256": "29e1937cceba398ce26337706284577f6289da739e3be407d53d0465efeb2b4f",
+      "label_sha256": "eff393cd01157ce2780b1d34b4e2446865906ab1a7919bf0f5d70f108c69f452"
+    }
+  }
+}
